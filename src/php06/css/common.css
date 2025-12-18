@@ -1,0 +1,18 @@
+.header {
+  background: linear-gradient(-90deg, red, blue);
+  height: 60px;
+}
+
+.header__inner {
+  padding: 10px 60px;
+  max-width: 1230px;
+  /* border: 1px solid black; */
+}
+
+
+.header__logo {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 24px;
+}

@@ -1,0 +1,12 @@
+.search-form__heading {
+    margin: 10px auto;
+    background: red;
+    border: 2px solid #000;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    border: 2px solid #000;
+}
